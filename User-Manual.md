@@ -16,19 +16,27 @@ _The portal (server) is currently the aspect of the project that contains any fu
 ### Installation
 1. Move the contents of Portal into your HTTP server's directory root.
 2. Create a database for the project.
-3. Create a file php/sqlcreds.php and copy the following into the file changing the fields appropriately for your database.
+3. Create a file php/sqlcreds.php and copy the following into the file between PHP tags, changing the fields appropriately for your database.
 `
-<?php
     $GLOBALS['server'] = "localhost";
     $GLOBALS['user'] = "[Database user]";
     $GLOBALS['pass'] = "[Database password]";
     $GLOBALS['dbname'] = "[Database name]";
-?>
 `
-4. Connect to the server.
+
+4. Load the site in your browser. (The login screen is currently not functional, to view the project in its current state please browse to localhost/page/index.php)
+
 
 ## Current functionality
+The site as it exists as of the data stamped at the top of this page has the following functionality:
+* Members -> Add
+* Members -> List
+* Members -> List -> Delete
+* Admins -> Add
+* Admins -> List
+* Admins -> List -> Delete
 
+_Login functionality is ready to be added, but we are currently waiting for the client to view the work before it is implemented._
 
 
 
